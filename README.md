@@ -445,7 +445,7 @@ Next.js · TypeScript · Supabase · PostgreSQL · Gemini AI
 
 <a href="https://www.nexora-ojt-tracker.online">
   <img
-    src="https://raw.githubusercontent.com/buildwithjaym/nexora-ojt-tracker-system/main/public/Nexora.png"
+    src="https://raw.githubusercontent.com/buildwithjaym/nexora-ojt-tracker-system/main/public/nexora-landing.jpg"
     width="88%"
     alt="Nexora OJT Tracking System"
   />
@@ -454,7 +454,7 @@ Next.js · TypeScript · Supabase · PostgreSQL · Gemini AI
 <h2>Nexora</h2>
 
 <p>
-  <strong>OJT Tracking, Verification & Monitoring System</strong>
+  <strong>Your Trusted OJT Monitoring & Evaluation System</strong>
 </p>
 
 </div>
