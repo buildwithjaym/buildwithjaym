@@ -264,10 +264,11 @@ Figma · Git · GitHub · VS Code · Vercel
 <div align="center">
 
 <img
-src="./assets/amoreframe.png"
-width="88%"
-alt="AmoreFrame Virtual Photobooth"
-/>
+    src="https://raw.githubusercontent.com/buildwithjaym/amoura-virtual-photobooth/main/public/images/landing-hero.jpg"
+    width="88%"
+    alt="Amoreframe: Virtual Photobooth"
+  />
+</a>
 
 <h2>AmoreFrame</h2>
 
